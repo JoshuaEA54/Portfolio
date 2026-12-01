@@ -80,7 +80,7 @@ export const EXPERIENCES_DATA = [
     description:
       "Modernized and containerized an institutional academic management platform (Node.js, Express, React, MariaDB) and led its migration from AWS Lightsail to the university's own servers. Built a web platform (React, FastAPI, PostgreSQL) that helps companies assess their information security compliance with international standards such as ISO 27001 and NIST CSF. I also maintain two institutional websites.",
     icon: React.createElement(LuCode2),
-    date: "Mar 2026 - Present",
+    date: "Mar 2026 - Nov 2026",
   },
   {
     title: "AI Code Evaluator — Alignerr (Freelance)",
